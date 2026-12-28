@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">__NOMBRE__</string>
+    <string name="descripcion">__DESCRIPCION__</string>
+    <string name="jid">__JID__</string>
+</resources>
